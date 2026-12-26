@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="222" viewBox="0 0 1080 222" role="img" aria-labelledby="heading description">
+  <title id="heading">JustZiyu</title>
+  <desc id="description">A mint Bézier curve curls across a navy grid and becomes a sleepy cat. An orange cursor adjusts one of the handles.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ada5ef" stroke-opacity=".16" stroke-width="1.25"/>
+    </pattern>
+    <linearGradient id="veil"><stop stop-color="#181432"/><stop offset=".37" stop-color="#181432"/><stop offset=".7" stop-color="#181432" stop-opacity="0"/></linearGradient>
+    <path id="spark" d="M0 -16Q2 -2 16 0Q2 2 0 16Q-2 2 -16 0Q-2 -2 0 -16Z"/>
+    <clipPath id="frame"><rect width="1080" height="222" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="#181432" d="M0 0H1080V222H0Z"/>
+    <path fill="url(#grid)" d="M0 0H1080V222H0Z"/>
+    <path fill="url(#veil)" d="M0 0H1080V222H0Z"/>
+    <g transform="translate(55 66)" fill="none" stroke="#fff5df" stroke-width="16" stroke-linejoin="round">
+      <path d="M15 5H55M47 6V51C47 83 7 83 7 54"/>
+      <path d="M76 22V54C76 82 114 79 114 52M114 22V74"/>
+      <path transform="translate(4 0)" d="M172 36C166 20 135 22 135 36C135 51 171 43 171 61C171 77 140 77 132 62" stroke-width="14"/>
+      <path transform="translate(8 0)" d="M199 6V56Q199 75 220 70M184 30H220"/>
+      <g stroke="#86edd3" transform="translate(10 0)">
+        <path d="M236 5H290L235 67H292"/>
+        <path d="M312 22V74"/>
+        <path transform="translate(2 0)" d="M332 24L357 75M382 24L355 79Q348 100 332 94" stroke-width="15"/>
+        <path transform="translate(6 0)" d="M401 22V54C401 82 439 79 439 52M439 22V74"/>
+      </g>
+      <use href="#spark" transform="translate(322 3) scale(.91)" fill="#ff812e" stroke="none"/>
+    </g>
+    <path d="M61 178H208" stroke="#ff832d" stroke-width="5" stroke-linecap="round"/>
+    <path d="M224 178H232M245 178H248" stroke="#ffba72" stroke-width="5" stroke-linecap="round"/>
+    <g stroke-linejoin="round" stroke-linecap="round">
+      <path d="M545 150C573 176 642 111 624 85C598 48 539 156 669 168Q725 175 761 157" stroke="#86edd3" stroke-width="5" fill="none"/>
+      <path d="M761 157Q745 141 753 111L765 49Q767 39 777 45L826 73Q856 66 886 73L933 45Q944 39 946 51L958 113Q973 182 857 182Q792 182 761 157Z" fill="#262049" stroke="#86edd3" stroke-width="5"/>
+      <path d="M792 114L826 116Q811 144 792 114M882 116L916 114Q901 144 882 116" fill="#ffdf81" stroke="#ffdf81" stroke-width="3"/>
+      <path d="M812 116V122M902 116V122" stroke="#181432" stroke-width="9"/>
+      <path d="M841 139Q847 147 854 138Q860 147 867 139" fill="none" stroke="#ffedcd" stroke-width="3.5"/>
+      <path d="M849 130H859L854 135Z" fill="#ff9364" stroke="#ff9364" stroke-width="2"/>
+      <path d="M741 127L782 133M744 150L781 144M926 133L971 127M928 144L966 151" stroke="#ffedcd" stroke-width="3.5"/>
+      <path d="M577 17L624 85L671 153M826 73L886 73" fill="none" stroke="#aba0f8" stroke-width="2" stroke-dasharray="5 6"/>
+      <path d="M886 73L933 45L980 17" stroke="#b8aeff" stroke-width="2" fill="none"/>
+      <g fill="#bcb0ff"><circle cx="577" cy="17" r="4.5"/><circle cx="671" cy="153" r="4.5"/><circle cx="980" cy="17" r="4.5"/></g>
+      <g fill="#181432" stroke="#ff984b" stroke-width="4">
+        <rect x="617" y="78" width="14" height="14" rx="2"/>
+        <rect x="754" y="150" width="14" height="14" rx="2"/>
+        <rect x="879" y="66" width="14" height="14" rx="2"/>
+        <rect x="926" y="38" width="14" height="14" rx="2"/>
+      </g>
+      <path d="M944 55L1001 78L977 85L992 108L979 116L964 92L949 109Z" fill="#ff792b" stroke="#181432" stroke-width="11"/>
+      <path d="M944 55L1001 78L977 85L992 108L979 116L964 92L949 109Z" fill="#ff792b" stroke="#fff3db" stroke-width="3"/>
+    </g>
+    <g fill="#84efd6"><use href="#spark" transform="translate(699 72) scale(.9)"/><use href="#spark" transform="translate(809 90) scale(.6)"/></g>
+    <g fill="#ff8430"><use href="#spark" transform="translate(1010 162) scale(.95)"/><circle cx="1018" cy="128" r="3.5"/><circle cx="684" cy="44" r="3.5"/></g>
+  </g>
+</svg>
