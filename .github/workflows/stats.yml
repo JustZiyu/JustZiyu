@@ -1,0 +1,31 @@
+name: Refresh public profile stats
+
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.repository == 'JustZiyu/JustZiyu' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Read public repository counts
+        env:
+          PROFILE_STATS_TOKEN: ${{ github.token }}
+        run: python3 scripts/stats.py
+      - name: Publish only a changed card
+        run: |
+          git add -- stats.svg
+          if git diff --cached --quiet -- stats.svg; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public GitHub stats" -- stats.svg
+          git push origin HEAD:main

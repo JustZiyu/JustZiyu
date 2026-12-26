@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="140" viewBox="0 0 840 140" role="img" aria-labelledby="title description">
+  <title id="title">Skills and tools</title>
+  <desc id="description">C++, Python, JavaScript, OpenGL, GLSL, Canvas and Git</desc>
+  <rect width="840" height="140" rx="19" fill="#181432"/>
+  <g transform="translate(2 0)">
+    <g transform="translate(65 53)">
+      <path d="M-5-31q5-3 10 0L26-19q4 2 4 7V12q0 5-4 7L5 31q-5 3-10 0L-26 19q-4-2-4-7V-12q0-5 4-7Z" fill="#94d5ff"/>
+      <path d="M-28 17L0 0 28 17 4 31q-4 2-8 0Z" fill="#438ce0"/>
+      <path d="M0 0 29-17Q30-15 30-10V10Q30 15 29 17Z" fill="#2855a2"/>
+      <path d="M10-8A14 14 0 1 0 10 8" stroke="#fff" stroke-width="8" fill="none"/>
+      <path d="M7 0H16M11.5-4.5V4.5M18 0H27M22.5-4.5V4.5" stroke="#fff" stroke-width="2.5"/>
+    </g>
+    <g transform="translate(183 53)">
+      <path fill="#6fb1ee" d="M-15-17V-22Q-15-30 0-30T15-22V-10Q15-1 6-1H-7Q-17-1-17 10V15H-22Q-30 15-30 0T-22-15H1V-17Z"/>
+      <path fill="#ffda75" transform="rotate(180)" d="M-15-17V-22Q-15-30 0-30T15-22V-10Q15-1 6-1H-7Q-17-1-17 10V15H-22Q-30 15-30 0T-22-15H1V-17Z"/>
+      <g fill="#181432"><circle cx="-8" cy="-23" r="2.8"/><circle cx="8" cy="23" r="2.8"/></g>
+    </g>
+    <g transform="translate(301 53)">
+      <rect x="-28" y="-28" width="56" height="56" rx="6" fill="#ffde58"/>
+      <path d="M-8-4V14C-8 22-18 22-20 15M19 2C17-5 5-5 5 2C5 9 20 7 20 15C20 22 7 23 3 16" stroke="#181432" stroke-width="6" fill="none"/>
+    </g>
+    <g transform="translate(419 53)">
+      <ellipse cx="0" cy="0" rx="34" ry="21" transform="rotate(-20)" fill="none" stroke="#82e8ff" stroke-width="3.6"/>
+      <path d="M0-8A10 10 0 1 0 0 8V0H-7M8-11V10H20" fill="none" stroke="#fef9ef" stroke-width="4.3" stroke-linejoin="round"/>
+      <circle cx="-26" cy="20" r="4.3" fill="#82e8ff"/>
+    </g>
+    <g transform="translate(537 53)">
+      <path d="M0-26 29 21H-29Z" fill="#393266"/>
+      <path d="M0-26 29 21H-29ZM0-26V5M-29 21 0 5 29 21" fill="none" stroke="#ddd3ff" stroke-width="3.6" stroke-linejoin="round"/>
+      <circle cy="-26" r="6.4" fill="#ff8956"/><circle cx="-29" cy="21" r="6.4" fill="#86edd3"/><circle cx="29" cy="21" r="6.4" fill="#9c90ff"/>
+    </g>
+    <g transform="translate(655 53)" fill="none" stroke-linecap="round">
+      <path d="M-27 21V-19H27V21" stroke="#b3a5f4" stroke-width="2.5" stroke-dasharray="4 5"/>
+      <path d="M-27 21C-27-19 27-19 27 21" stroke="#86edd3" stroke-width="5"/>
+      <g stroke="#ff924e" stroke-width="3" fill="#181432">
+        <rect x="-32" y="16" width="10" height="10" rx="1"/><rect x="22" y="16" width="10" height="10" rx="1"/>
+      </g>
+      <circle cx="27" cy="-19" r="5" fill="#ff924e"/><circle cx="-27" cy="-19" r="5" fill="#ff924e"/>
+    </g>
+    <g transform="translate(773 53)">
+      <rect x="-23" y="-23" width="46" height="46" rx="5" transform="rotate(45)" fill="#ff7952"/>
+      <path d="M-6 13V-11M-15-20L13 8" stroke="#181432" stroke-width="4.5" fill="none"/>
+      <g fill="#181432"><circle cx="-6" cy="13" r="5.2"/><circle cx="-6" cy="-11" r="5.2"/><circle cx="13" cy="8" r="5.2"/></g>
+    </g>
+    <g fill="#fff5df" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" transform="translate(0 117)">
+      <text x="65">C++</text>
+      <text x="183">Python</text>
+      <text x="301">JavaScript</text>
+      <text x="419">OpenGL</text>
+      <text x="537">GLSL</text>
+      <text x="655">Canvas</text>
+      <text x="773">Git</text>
+    </g>
+  </g>
+</svg>

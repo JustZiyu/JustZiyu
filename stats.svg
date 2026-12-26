@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="164" viewBox="0 0 840 164" role="img" aria-labelledby="title description">
+  <title id="title">Public GitHub stats for JustZiyu</title>
+  <desc id="description">7 public repositories, including 5 originals and 2 forks. Non-fork repositories have 3 distinct primary languages and 0 stars.</desc>
+  <rect width="840" height="164" rx="19" fill="#181432"/>
+  <g fill="none" stroke="#413961" stroke-width="2">
+    <path d="M368 32V132M633 32V132"/>
+  </g>
+  <g fill="#fff5df" font-family="Arial, Helvetica, sans-serif">
+    <g text-anchor="middle" transform="translate(96 82)">
+      <g fill="none" stroke-width="11">
+        <circle r="58" stroke="#ff8a43"/>
+        <circle r="58" stroke="#86edd3" stroke-dasharray="260.3034 365" transform="rotate(-90)"/>
+      </g>
+      <text y="6" font-size="46" font-weight="bold">7</text>
+      <text y="30" font-size="19" fill="#e1dcf8">Repos</text>
+    </g>
+    <g font-size="21" fill="#e1dcf8">
+      <circle cx="191" cy="58" r="7" fill="#86edd3"/>
+      <circle cx="191" cy="107" r="7" fill="#ff8a43"/>
+      <text x="209" y="65">Originals</text>
+      <text x="209" y="114">Forks</text>
+    </g>
+    <g font-weight="bold" font-size="27" text-anchor="end">
+      <text x="337" y="67">5</text>
+      <text x="337" y="116">2</text>
+    </g>
+    <g font-size="45" font-weight="bold" text-anchor="middle">
+      <text x="530" y="82">3</text>
+      <text x="766" y="81" font-size="45">0</text>
+    </g>
+    <g font-size="21" text-anchor="middle" fill="#e1dcf8">
+      <text x="500" y="121">Primary languages</text>
+      <text x="734" y="121">Stars</text>
+    </g>
+    <path d="M457 54L445 65L457 76M486 54L498 65L486 76M477 48L466 82" stroke="#b9acff" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(-10)" d="M702 44L709 58L725 60L713 71L716 86L702 79L688 86L690 71L679 60L695 58Z" stroke="#ffde82" fill="#ffde82" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>

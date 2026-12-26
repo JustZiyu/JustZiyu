@@ -1,17 +1,22 @@
-![JustZiyu · 用贝塞尔曲线画出的小猫](./banner.svg)
+![JustZiyu and a sleepy cat drawn with Bézier curves](./banner.svg)
 
-你好，我是 Ziyu。横幅里那只猫藏在几行 SVG 里，每边的胡须只用了两条短线。[看看它的画法 ↗](https://github.com/JustZiyu/JustZiyu/blob/main/banner.svg?plain=1)
+The [cat in my banner](https://github.com/JustZiyu/JustZiyu/blob/main/banner.svg?plain=1) is drawn with Bézier curves. I use the same idea to smooth freehand strokes in Doodle Lab.
 
-### 代表作
+### Skills & tools
 
-**[Doodle Lab · 涂鸦进化室](https://github.com/JustZiyu/doodle-lab)**  
-在随机底稿上添几笔，再用二次曲线平滑笔迹，给闭合区域填色。画布会自动保存草稿，方便对照原稿、挑选版本并导出 PNG。
+![C++, Python, JavaScript, OpenGL, GLSL, HTML Canvas and Git](./skills.svg)
 
-**[Neon Tetris · 霓虹方块](https://github.com/JustZiyu/neon-tetris)**  
-用 Canvas 绘制棋盘和方块，支持键盘和触屏操作。按方向键移动或旋转方块，按空格键直接落下。
+### Selected projects
 
-### 技能与工具
+**[Library Walk](https://github.com/JustZiyu/library-walk)** · C++ and OpenGL  
+Explore a two-story library, watch the rain from a window seat, or turn the pages of a book under a moving desk lamp.
 
-- **计算机图形学**　`C++` `OpenGL` `GLSL`　搭建三维场景，处理纹理、光照和阴影
-- **网页交互**　`JavaScript` `Canvas` `IndexedDB`　绘制图形、响应触控，在浏览器里保存草稿
-- **数学建模**　`Python`　用代码实现模型，分析结果并绘图
+**[Doodle Lab](https://github.com/JustZiyu/doodle-lab)** · JavaScript and Canvas  
+Add a few strokes to a sketch, smooth the lines, and fill enclosed shapes. Compare versions before exporting a PNG.
+
+**[Neon Tetris](https://github.com/JustZiyu/neon-tetris)** · JavaScript and Canvas  
+Play a falling-block puzzle in the browser with a keyboard or touch controls.
+
+### GitHub stats
+
+![Public repository count, breakdown by fork status, primary languages and stars](./stats.svg)
