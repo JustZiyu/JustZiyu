@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="164" viewBox="0 0 840 164" role="img" aria-labelledby="title description">
   <title id="title">Public GitHub stats for JustZiyu</title>
-  <desc id="description">8 public repositories, including 6 originals and 2 forks. Non-fork repositories have 4 distinct primary languages and 0 stars.</desc>
+  <desc id="description">9 public repositories, including 7 originals and 2 forks. Non-fork repositories have 4 distinct primary languages and 0 stars.</desc>
   <rect width="840" height="164" rx="19" fill="#181432"/>
   <g fill="none" stroke="#413961" stroke-width="2">
     <path d="M368 32V132M633 32V132"/>
@@ -9,9 +9,9 @@
     <g text-anchor="middle" transform="translate(96 82)">
       <g fill="none" stroke-width="11">
         <circle r="58" stroke="#ff8a43"/>
-        <circle r="58" stroke="#86edd3" stroke-dasharray="273.3186 365" transform="rotate(-90)"/>
+        <circle r="58" stroke="#86edd3" stroke-dasharray="283.4415 365" transform="rotate(-90)"/>
       </g>
-      <text y="6" font-size="46" font-weight="bold">8</text>
+      <text y="6" font-size="46" font-weight="bold">9</text>
       <text y="30" font-size="19" fill="#e1dcf8">Repos</text>
     </g>
     <g font-size="21" fill="#e1dcf8">
@@ -21,7 +21,7 @@
       <text x="209" y="114">Forks</text>
     </g>
     <g font-weight="bold" font-size="27" text-anchor="end">
-      <text x="337" y="67">6</text>
+      <text x="337" y="67">7</text>
       <text x="337" y="116">2</text>
     </g>
     <g font-size="45" font-weight="bold" text-anchor="middle">
